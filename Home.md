@@ -1,6 +1,6 @@
 This project is illustrating the modifications made to my Wanhao Duplicator i3 V2.1.
 
-Used Autodesk's Inventor to CAD the machine and 3D parts for a dual-fan cooling system using Antclab's BL Touch V2, e3D's V6 All-Metal Hotend and their Titan Extruder.
+Used Autodesk's Inventor to CAD the machine and 3D printed parts; for a dual-fan cooling system using Antclab's BL Touch V2, e3D's V6 All-Metal Hotend and their Titan Extruder.
 
 Printed parts on this machine.
 
