@@ -6,9 +6,7 @@ Printed parts on this machine.
 
 Parts to print are in the 'stl' folder
 
-Download the 'i3_Assembly.zip' to view the complete assembly.
-
-   i3_Assembly.iam is the parent file.
+Download the 'i3_Assembly.zip' to view the complete assembly. [i3_Assembly.iam is the parent file.]
 
 [Rotatable Complete Assembly](https://sketchfab.com/3d-models/i3-complete-assembly-2-d00e5703c174451abf369f11ab2b15ba)
 
