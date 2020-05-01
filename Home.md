@@ -14,13 +14,13 @@ Download the 'i3_Assembly.zip' to view the complete assembly. ['i3_Assembly.iam'
 
 Enjoy...
 
-## Explosion Key
-
-![i3 Duplicator Explosion Key](https://www.frogmandesignz.com/images/gallery/i3_Explosion_Horizontal_LinkedIn.png)
-
 ## Renders
 
 ![i3 Duplicator Renders](https://www.frogmandesignz.com/images/gallery/i3_Group_Render.png)
+
+## Explosion Key
+
+![i3 Duplicator Explosion Key](https://www.frogmandesignz.com/images/gallery/i3_Explosion_Horizontal_LinkedIn.png)
 
 ## Left Cooling Shroud Drawing
 
