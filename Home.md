@@ -14,6 +14,10 @@ Download the 'i3_Assembly.zip' to view the complete assembly. ['i3_Assembly.iam'
 
 Enjoy...
 
+## Froggie i3
+
+(https://www.frogmandesignz.com/images/gallery/Froggie_i3.png)
+
 ## Renders
 
 ![i3 Duplicator Renders](https://www.frogmandesignz.com/images/gallery/i3_Group_Render.png)
