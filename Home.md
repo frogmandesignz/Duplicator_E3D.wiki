@@ -16,7 +16,7 @@ Enjoy...
 
 ## Explosion Key
 
-![i3 Duplicator Explosion Key](https://www.frogmandesignz.com/images/gallery/i3_Explosion_Horizontal_LinkedIn.jpg)
+![i3 Duplicator Explosion Key](https://www.frogmandesignz.com/images/gallery/i3_Explosion_Horizontal_LinkedIn.png)
 
 ## Renders
 
