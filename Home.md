@@ -16,7 +16,7 @@ Enjoy...
 
 ## Froggie i3
 
-(https://www.frogmandesignz.com/images/gallery/Froggie_i3.png)
+![Froggie i3](https://www.frogmandesignz.com/images/gallery/Froggie_i3.png)
 
 ## Renders
 
