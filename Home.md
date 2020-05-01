@@ -20,7 +20,7 @@ Enjoy...
 
 ## Renders
 
-![i3 Duplicator Renders](https://www.frogmandesignz.com/images/gallery/i3_Group_Render.pdf)
+![i3 Duplicator Renders](https://www.frogmandesignz.com/images/gallery/i3_Group_Render.png)
 
 ## Left Cooling Shroud Drawing
 
