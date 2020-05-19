@@ -46,7 +46,8 @@ Enjoy...
 
 ![Heatsink Shroud Drawing](https://www.frogmandesignz.com/images/gallery/e3D_Heatsink_Drawing.png)
 
+## Printed Parts
 
-
+![Printed Parts](https://www.frogmandesignz.com/Linkedin/e3D.png)
 
 
